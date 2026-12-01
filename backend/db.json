@@ -1,0 +1,21 @@
+{
+  "newsletter": [
+    {
+      "id": "_TgGupNbYoY",
+      "email": "joao.marcos@gmail.com"
+    }
+  ],
+  "produtos": [
+    {
+      "id": "gKUPUgGpx1Y",
+      "nome": "Camisa Palmeiras 2026",
+      "slug": "camisa-palmeiras-2026",
+      "preco": 349.9,
+      "estoque": 20,
+      "marca": "Puma",
+      "modelo": "Torcedor Masculina",
+      "descricao": "Camisa oficial do Palmeiras, verde, com escudo bordado.",
+      "capa": "https://picsum.photos/seed/palmeiras/600/400"
+    }
+  ]
+}
